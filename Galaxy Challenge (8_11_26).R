@@ -2,6 +2,8 @@
 #exploring spectroscopic observations of 486 nearby galaxies from the 
 #Palomar Spectroscopic Survey
 
+require(tidyverse)
+
 #Questions
 #What types of nuclear activity are most common, and how does that vary with 
 ##galaxy morphology (spirals vs. ellipticals)?
@@ -20,3 +22,8 @@ palomar_survey = readr::read_csv('https://raw.githubusercontent.com/rfordatascie
 #What types of nuclear activity are most common, and how does that vary with 
 ##galaxy morphology (spirals vs. ellipticals)?
 
+nuclear_activity = palomar_survey |>
+  select(galaxy_name, hubble_type, activity_type, activity_subtype)
+
+nuclear_activity |>
+  ggplot()
