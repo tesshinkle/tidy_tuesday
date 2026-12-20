@@ -5,6 +5,13 @@ the Quarto Markdown Report I create to summarize what I created and what I took 
 
 Each new challenge will have the Tuesday it is linked to in the R script title, whether it was created that week or not.\
 
+## Time Magazine Challenge (12-15-26)
+The Time magazine challenge looks at the magazine's person of the year from 1927-2026. The data also includes the person's lifetime, gender, how many times the person was nominated, notes, and any runner-ups. The report of the Time magazine challenge is accessible through the Jupyter Notebook file (.ipynb)\
+The following questions were answered for the challenge:
+* How many women have been named Person of the Year (POTY) by Time magazine compared to men?
+* What kinds of roles have POTY had throughout the decades? For example, look at key words like "President", "Athlete", "CEO", etc. and see if there are patterns throughout the years.
+* How many were under 30 when named POTY?
+
 ## Basotho Wool Challenge (8-4-26)
 The basotho wool challenge looks into Lesotho's wool trade from 2010 to 2024. 
 It also looks at the impact of the weather months on the trade industry as well as which countries are the biggest importers at different times.
